@@ -2,4 +2,4 @@
 
 # Table of Contents
 ### Allgemein
-- Geister
+- [Geister](https://github.com/SimonRenggli1/Spirit-Seekers/wiki/Geister)
