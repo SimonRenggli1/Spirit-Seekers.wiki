@@ -1,6 +1,6 @@
 # Spectra
 
-Spectra ist ein schneller und beweglicher Geist, der es ihm ermöglicht, schnell aus Angriffen zu entkommen. Es kann auch durch Wände und andere Hindernisse hindurchgehen, was es schwer zu fangen macht. Spectra hat jedoch auch Schwächen, wie zum Beispiel seine Zerbrechlichkeit.
+Spectra ist ein schneller und beweglicher Geist, der es ihm ermöglicht, schnell aus Angriffen zu entkommen. Er kann auch durch Wände und andere Hindernisse hindurchgehen, was es schwer zu fangen macht. Spectra hat jedoch auch Schwächen, wie zum Beispiel seine Zerbrechlichkeit.
 
 Fangmethoden:
 - Ghost Traps
@@ -14,7 +14,7 @@ Fangmethoden:
 
 # Haunter
 
-Haunter hat die Fähigkeit, Angst und Schrecken zu verbreiten und so die Spieler zu beeinflussen. Es kann auch Angriffe auf die Psyche der Spieler starten, indem es Halluzinationen erzeugt. Haunter ist jedoch anfällig für geistige Angriffe und schwer zu fangen, da es sich oft in Gedanken aufhält.
+Haunter hat die Fähigkeit, Angst und Schrecken zu verbreiten und so die Spieler zu beeinflussen. Er kann auch Angriffe auf die Psyche der Spieler starten, indem es Halluzinationen erzeugt. Haunter ist jedoch anfällig für geistige Angriffe und schwer zu fangen, da es sich oft in Gedanken aufhält.
 
 Fangmethoden:
 - Geistige Angriffe (z.B. Amulette oder Weihwasser)
